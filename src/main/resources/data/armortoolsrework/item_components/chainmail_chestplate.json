@@ -1,0 +1,29 @@
+{
+  "targets": "minecraft:chainmail_chestplate",
+  "components": {
+    "minecraft:max_damage": 263,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:generic.armor",
+        "id": "minecraft:armor_bonus",
+        "amount": 3.78,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:generic.armor_toughness",
+        "id": "minecraft:armor_toughness_bonus",
+        "amount": 0.66,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:generic.movement_speed",
+        "id": "minecraft:movement_speed_bonus",
+        "amount": -0.025,
+        "operation": "add_multiplied_base",
+        "slot": "chest"
+      }
+    ]
+  }
+}

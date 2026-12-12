@@ -1,0 +1,29 @@
+{
+  "targets": "minecraft:diamond_leggings",
+  "components": {
+    "minecraft:max_damage": 529,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:generic.armor",
+        "id": "minecraft:armor_bonus",
+        "amount": 5.83,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:generic.armor_toughness",
+        "id": "minecraft:armor_toughness_bonus",
+        "amount": 2,
+        "operation": "add_value",
+        "slot": "legs"
+      },
+      {
+        "type": "minecraft:generic.movement_speed",
+        "id": "minecraft:movement_speed_bonus",
+        "amount": -0.0875,
+        "operation": "add_multiplied_base",
+        "slot": "legs"
+      }
+    ]
+  }
+}

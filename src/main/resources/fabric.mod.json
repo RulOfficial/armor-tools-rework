@@ -1,0 +1,22 @@
+{
+	"schemaVersion": 1,
+	"id": "armortoolsrework",
+	"version": "${version}",
+	"name": "Armor Tools Rework",
+	"description": "Rebalances vanilla armor and tools with custom stats and recipes.",
+	"authors": [
+		"Rul"
+	],
+	"contact": {
+		"sources": "https://github.com/RulOfficial/armor-tools-rework"
+	},
+	"license": "CC-BY-NC-SA-4.0",
+	"icon": "assets/armortoolsrework/icon.png",
+	"environment": "*",
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

@@ -1,0 +1,21 @@
+{
+  "targets": "minecraft:iron_axe",
+  "components": {
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:generic.attack_speed",
+        "id": "minecraft:attack_speed_bonus",
+        "amount": 1,
+        "operation": "add_value",
+        "slot": "mainhand"
+      },
+      {
+        "type": "minecraft:generic.attack_damage",
+        "id": "minecraft:attack_damage_bonus",
+        "amount": 8,
+        "operation": "add_value",
+        "slot": "mainhand"
+      }
+    ]
+  }
+}

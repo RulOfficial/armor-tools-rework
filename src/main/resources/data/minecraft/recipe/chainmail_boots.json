@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "minecraft:leather_boots" },
+    { "item": "minecraft:chain" },
+    { "item": "minecraft:chain" },
+    { "item": "minecraft:chain" },
+    { "item": "minecraft:chain" }
+  ],
+  "result": { "count": 1, "id": "minecraft:chainmail_boots" }
+}

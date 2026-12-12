@@ -1,0 +1,29 @@
+{
+  "targets": "minecraft:leather_helmet",
+  "components": {
+    "minecraft:max_damage": 57,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:generic.armor",
+        "id": "minecraft:armor_bonus",
+        "amount": 1.46,
+        "operation": "add_value",
+        "slot": "head"
+      },
+      {
+        "type": "minecraft:generic.armor_toughness",
+        "id": "minecraft:armor_toughness_bonus",
+        "amount": 0,
+        "operation": "add_value",
+        "slot": "head"
+      },
+      {
+        "type": "minecraft:generic.movement_speed",
+        "id": "minecraft:movement_speed_bonus",
+        "amount": 0,
+        "operation": "add_multiplied_base",
+        "slot": "head"
+      }
+    ]
+  }
+}

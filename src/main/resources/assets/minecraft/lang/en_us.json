@@ -1,0 +1,28 @@
+{
+  "item.minecraft.iron_chestplate": "Iron Plate Chestplate",
+  "item.minecraft.iron_leggings": "Iron Plate Leggings",
+  "item.minecraft.iron_helmet": "Iron Plate Helmet",
+  "item.minecraft.iron_boots": "Iron Plate Boots",
+
+  "item.minecraft.golden_chestplate": "Gold-Gilded Plate Chestplate",
+  "item.minecraft.golden_leggings": "Gold-Gilded Plate Leggings",
+  "item.minecraft.golden_helmet": "Gold-Gilded Plate Helmet",
+  "item.minecraft.golden_boots": "Gold-Gilded Plate Boots",
+
+  "item.minecraft.diamond_chestplate": "Diamond-Inlaid Plate Chestplate",
+  "item.minecraft.diamond_leggings": "Diamond-Inlaid Plate Leggings",
+  "item.minecraft.diamond_helmet": "Diamond-Inlaid Plate Helmet",
+  "item.minecraft.diamond_boots": "Diamond-Inlaid Plate Boots",
+
+  "item.minecraft.golden_sword": "Gold-Gilded Sword",
+  "item.minecraft.golden_axe": "Gold-Gilded Axe",
+  "item.minecraft.golden_pickaxe": "Gold-Gilded Pickaxe",
+  "item.minecraft.golden_shovel": "Gold-Gilded Shovel",
+  "item.minecraft.golden_hoe": "Gold-Gilded Hoe",
+
+  "item.minecraft.diamond_sword": "Diamond-Inlaid Sword",
+  "item.minecraft.diamond_axe": "Diamond-Inlaid Axe",
+  "item.minecraft.diamond_pickaxe": "Diamond-Inlaid Pickaxe",
+  "item.minecraft.diamond_shovel": "Diamond-Inlaid Shovel",
+  "item.minecraft.diamond_hoe": "Diamond-Inlaid Hoe"
+}

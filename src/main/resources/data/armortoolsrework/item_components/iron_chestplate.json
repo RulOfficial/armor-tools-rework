@@ -1,0 +1,29 @@
+{
+  "targets": "minecraft:iron_chestplate",
+  "components": {
+    "minecraft:max_damage": 434,
+    "minecraft:attribute_modifiers": [
+      {
+        "type": "minecraft:generic.armor",
+        "id": "minecraft:armor_bonus",
+        "amount": 5.22,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:generic.armor_toughness",
+        "id": "minecraft:armor_toughness_bonus",
+        "amount": 1.32,
+        "operation": "add_value",
+        "slot": "chest"
+      },
+      {
+        "type": "minecraft:generic.movement_speed",
+        "id": "minecraft:movement_speed_bonus",
+        "amount": -0.05625,
+        "operation": "add_multiplied_base",
+        "slot": "chest"
+      }
+    ]
+  }
+}

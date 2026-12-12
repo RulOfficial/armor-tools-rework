@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": {
+    "item": "minecraft:iron_helmet"
+  },
+  "addition": {
+    "item": "minecraft:diamond"
+  },
+  "template": {
+    "item": "diamond"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:diamond_helmet"
+  }
+}
