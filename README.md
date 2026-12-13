@@ -7,6 +7,7 @@ A Fabric mod that rebalances vanilla armor and tool stats, and changes several o
 - Minecraft 1.21.1
 - Fabric Loader
 - Fabric API
+- [Item Components](https://github.com/boyonk913/item-components) (required; use a version compatible with Minecraft 1.21.1)
 - Java 21 or later
 
 ## Building
