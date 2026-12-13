@@ -5,14 +5,14 @@
     "minecraft:attribute_modifiers": [
       {
         "type": "minecraft:generic.attack_damage",
-        "id": "minecraft:attack_damage_bonus",
+        "id": "minecraft:golden_sword_attack_damage_bonus",
         "amount": 6.5,
         "operation": "add_value",
         "slot": "mainhand"
       },
       {
         "type": "minecraft:generic.attack_speed",
-        "id": "minecraft:attack_speed_bonus",
+        "id": "minecraft:golden_sword_attack_speed_bonus",
         "amount": 1.6,
         "operation": "add_value",
         "slot": "mainhand"
